@@ -14,4 +14,4 @@ git stash
 git reset
 git rebase
 
-direct commint
+This is the new change.
