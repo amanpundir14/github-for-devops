@@ -13,3 +13,5 @@ git fetch
 git stash
 git reset
 git rebase
+
+This is the new change.
